@@ -1,0 +1,29 @@
+<!--index.wxml-->
+<!-- 登录页面 -->
+<view class="login-container">
+  <view class="login-content">
+    <!-- Logo 或标题区域 -->
+    <view class="logo-section">
+      <view class="logo-placeholder">
+        <text class="logo-text">大庄科</text>
+      </view>
+      <text class="app-title">大庄科微信小程序</text> 
+      <text class="app-subtitle">欢迎使用</text>
+    </view>
+
+    <!-- 登录按钮区域 -->
+    <view class="login-section">
+      <button 
+        class="login-btn {{loading ? 'loading' : ''}}" 
+        bindgetuserinfo="handleGetUserInfo"
+        disabled="{{loading}}"
+        open-type="getUserProfile"
+      >
+        <text wx:if="{{!loading}}">微信登录</text>
+        <text wx:else>登录中...</text>
+      </button>
+      
+      <text class="login-tip">点击按钮进行微信登录</text>
+    </view>
+  </view>
+</view>
