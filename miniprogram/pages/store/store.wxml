@@ -1,0 +1,4 @@
+<view class="store-container">
+    <!-- 商品卡片 -->
+    <store-product appid="{{shopAppId}}" product-id="{{productId}}" bind:bindentersuccess="onEnterSuccess" bind:bindentererror="onEnterError" />
+</view>

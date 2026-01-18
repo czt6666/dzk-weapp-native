@@ -1,1 +1,0 @@
-<web-view id="webview" src="{{h5Url}}" bindmessage="handleMessage"></web-view>
