@@ -1,10 +1,10 @@
 {
     "pages": [
         "pages/index/index",
+        "pages/jump/jump",
         "pages/login/login",
         "pages/store/store",
-        "pages/logs/logs",
-        "pages/jump/jump"
+        "pages/logs/logs"
     ],
     "window": {
         "navigationBarBackgroundColor": "#fff",

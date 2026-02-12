@@ -1,16 +1,15 @@
-<view class="container" style="padding: 20px;">
-    <!-- 显示参数信息 -->
-    <text>接收的 appId: {{appId}}</text>
-    <text>接收的 path: {{path}}</text>
-    <text>接收的 extraData: {{extraDataStr}}</text>
+<view class="box">
+    <text class="title">即将前往新页面</text>
 
-    <!-- 用户点击触发跳转小程序 -->
-    <button bindtap="onTapNavigate" type="primary" style="margin-top: 20px;">
-        继续跳转...
+    <text class="desc">
+        你将跳转至相关服务页面，继续完成后续操作。
+    </text>
+
+    <button class="primary-btn" bindtap="onTapNavigate">
+        继续前往
     </button>
 
-    <!-- 返回上一级页面（index） -->
-    <button bindtap="goBackIndex" style="margin-top: 20px;">
-        返回首页
+    <button class="secondary-btn" bindtap="goBackIndex">
+        暂不前往，返回首页
     </button>
 </view>
